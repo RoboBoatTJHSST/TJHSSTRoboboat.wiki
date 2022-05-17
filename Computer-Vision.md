@@ -16,4 +16,4 @@ This takes a large amount of time, roughly ~1.5 hours of being connected to wifi
 Note that this requires a specific version of the Raspberry Pi 4. You’ll know if you have the wrong version if running free -h in terminal yields fewer 6gb. You need at least 6.5gb to use this method.
 
 ### Method 3
-Use Ubuntu Headless (ask Mr. Gordon for how to set this up). This will work, but it takes a while to set up and you will have to use your keyboard to edit everything in what is essentially Vim, **so best of luck**.
+Use Ubuntu Headless (ask Mr. Gordon for how to set this up). This will work, but it takes a while to set up and you will have to use your keyboard to edit everything in what is essentially Vim, *so best of luck*.
