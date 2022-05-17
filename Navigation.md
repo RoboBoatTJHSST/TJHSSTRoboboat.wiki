@@ -22,7 +22,7 @@ The position, velocity, and acceleration of the boat are computed using CAKE equ
 
 Insert diagram of like boat and projection stuff
 The problem here is that acceleration in tangential and forward directions are no longer purely in the ihat and jhat directions. Thus, to figure out the net acceleration, we must project the tangential and forward accelerations into each direction, yielding the following set of equations: 
-![image](https://user-images.githubusercontent.com/50377130/168827960-13620143-7820-48c0-82aa-d02da9b68b95.png)
+<img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 ![image](https://user-images.githubusercontent.com/50377130/168828038-10b2c80c-9b23-400f-9c3e-2adefccdbfe1.png)
 You can use these accelerations to solve for the absolute velocity and position of the boat.
 
