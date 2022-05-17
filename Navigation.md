@@ -25,3 +25,18 @@ The problem here is that acceleration in tangential and forward directions are n
 ![image](https://user-images.githubusercontent.com/50377130/168827960-13620143-7820-48c0-82aa-d02da9b68b95.png)
 ![image](https://user-images.githubusercontent.com/50377130/168828038-10b2c80c-9b23-400f-9c3e-2adefccdbfe1.png)
 You can use these accelerations to solve for the absolute velocity and position of the boat.
+
+## Pixhawk + Pi
+
+It can be rather tricky to get these two devices to talk to each other. The first step is making sure the serial port is enabled on the Raspberry Pi: **insert guide**. Once that’s set up, follow the below wiring diagrams:
+
+[**Rpi pinout**]
+[**Pixhawk pinout**]
+Fully set up the pixhawk using qDroneControl or (whatever the other software is called). _Make sure everything is calibrated and connected._
+
+Then in the code, using dronekit, run the following:
+
+The baud rate MUST be [number].
+If you’re getting heartbeat errors, check to make sure all the GPS is connected to the Pixhawk, and ensure everything is calibrated. If that doesn’t work, check [] in qGroundcontrol and ensure it’s [].
+
+If you’re still getting heartbeat errors, get a logic analyzer from Mr. Gordon, and make sure that both the Rx and Tx pins are receiving data. This won’t fix your problem, but it will at least tell you if it's the Pixhawk or the Pi’s that is acting up, as only one of them will be transmitting or receiving before the connection is established.
