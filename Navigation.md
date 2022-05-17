@@ -3,9 +3,9 @@
 ## Algorithms
 
 Our year, the navigation challenge was navigating between red and green buoys. Overall, our approach was:
-Find the closest red and green buoys (you can do this just by looking at the buoy sizes)
-Use a weighted average (based on how large the buoys appear) to choose a point between the two buoys that you wish to travel to.
-Turn until that target point is in the center of your FOV.
+1. Find the closest red and green buoys (you can do this just by looking at the buoy sizes)
+2. Use a weighted average (based on how large the buoys appear) to choose a point between the two buoys that you wish to travel to.
+3. Turn until that target point is in the center of your FOV.
 
 This was fairly performant, and is highly tunable, you can adjust the weighting function to whatever you want.
 
