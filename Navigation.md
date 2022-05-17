@@ -12,3 +12,16 @@ Our year, the navigation challenge was navigating between red and green buoys. O
 This was fairly performant, and is highly tunable, you can adjust the weighting function to whatever you want.
 
 To send this to the boat, you essentially say the forward acceleration is constant, and that the tangential acceleration (which does all the turning), is calculated by accelerating at some chosen rate until the target point is in view. Then, you integrate this acceleration to get the desired velocity you want the boat to travel at. This is a necessary step, because the pixhawk only lets you send desired velocities and positions, not accelerations. From here you can use the DroneKit-Python API to send your commands to the Pixhawk.
+
+## Simulator
+
+*Insert diagram of camera.*
+The essential part of our simulator was calculating the camera view. In essence, a camera scales down the y-distance of objects until the y-distance is equivalent to the frame distance. Thus, camera’s scale all objects by _y / Dcos(theta)_, as shown in the diagram. This is essentially all you need!
+
+The position, velocity, and acceleration of the boat are computed using CAKE equations. Essentially, the acceleration is set based on your navigation algorithms. Then the velocity is computed through v_0 += acceleration * dt. Similarly, the position is computed using x_0 += v_0 * dt. This gets a bit more complex if you want to accelerate relative to the boat.
+
+Insert diagram of like boat and projection stuff
+The problem here is that acceleration in tangential and forward directions are no longer purely in the ihat and jhat directions. Thus, to figure out the net acceleration, we must project the tangential and forward accelerations into each direction, yielding the following set of equations: 
+![image](https://user-images.githubusercontent.com/50377130/168827960-13620143-7820-48c0-82aa-d02da9b68b95.png)
+![image](https://user-images.githubusercontent.com/50377130/168828038-10b2c80c-9b23-400f-9c3e-2adefccdbfe1.png)
+You can use these accelerations to solve for the absolute velocity and position of the boat.
