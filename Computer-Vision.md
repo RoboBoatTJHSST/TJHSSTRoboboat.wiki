@@ -7,7 +7,7 @@
 [Follow this guide!](https://singleboardbytes.com/647/install-opencv-raspberry-pi-4.htm)
 This is by far the fastest method. If you want to speed up the process, copy all the commands listed in the guide and paste them into a script file (.sh), then just run your script file so you don’t have to manually run like thirty commands. This method works by just using pip, which means no compilation (which is a lot faster). Only downside is that it takes ~30 min to install the dependencies needed to actually use pip properly. 
 
-Should work on any raspberry pi 4.
+*This **should** work on any raspberry pi 4.*
 
 ### Method 2
 [Follow this guide!](https://qengineering.eu/install-opencv-4.5-on-raspberry-pi-4.html)
