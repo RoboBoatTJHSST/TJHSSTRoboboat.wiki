@@ -2,6 +2,8 @@
 
 ## Algorithms
 
+[Video Demo](https://www.youtube.com/watch?v=iFxn_Ew1EVw)
+
 Our year, the navigation challenge was navigating between red and green buoys. Overall, our approach was:
 1. Find the closest red and green buoys (you can do this just by looking at the buoy sizes)
 2. Use a weighted average (based on how large the buoys appear) to choose a point between the two buoys that you wish to travel to.
