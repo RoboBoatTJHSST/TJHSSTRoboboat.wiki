@@ -17,5 +17,3 @@ Note that this requires a specific version of the Raspberry Pi 4. You’ll know 
 
 ### Method 3
 Use Ubuntu Headless (ask Mr. Gordon for how to set this up). This will work, but it takes a while to set up and you will have to use your keyboard to edit everything in what is essentially Vim, **so best of luck**.
-
-<img width="52" alt="image" src="https://user-images.githubusercontent.com/50377130/168822593-c03f7373-f498-459d-95d0-2db759eefd26.png">
