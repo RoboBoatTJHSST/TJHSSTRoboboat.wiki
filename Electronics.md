@@ -2,8 +2,10 @@
 
 # System Overview 
 ## Wiring
+Heat shrink everything! Water + electricity = bad
 ## Batteries
 We used NiMH 7.2V batteries. NiMH is prefereble to LiPo because it's more forgiving and less prone to fire. 
+
 ## Thruster and ESCS
 We used [BlueRobotics T200 Thrusters](https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t200-thruster-r2-rp/). Yes, they are expensive but are worth every penny. We also **highly** recommend using the BlueRobotics ESCs. They are slightly more expensive but the compatibility with the thrusters saves so much time. Also, they don't blow up.
 
